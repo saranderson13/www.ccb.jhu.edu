@@ -48,7 +48,7 @@ Until 2025, Postdoctoral Fellow
 
 (christopher-pockrandt)=
 ```{grid} 1 1 1 1
-:::{grid-item-card} Christopher Pocktrandt, Ph.D.
+:::{grid-item-card} Christopher Pockrandt
 :class-card: people-card
 :class-body: people-card-body nopic-card
 :class-title: people-card-title
@@ -191,455 +191,282 @@ Until 2012, Postdoctoral Fellow
 ```
 
 (alaina-shumate)=
-## Alaina Shumate, Ph.D.
+```{grid} 1 1 1 1
+:::{grid-item-card} Alaina Shumate, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/alaina-shumate.webp
+:img-alt: Alaina Shumate, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Scientist II, [Dana-Farber Cancer Institute](https://www.dana-farber.org/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Ph.D. Student
 
-:::{image} /_static/people/alaina-shumate.webp
-:width: 240px
-:alt: Alaina Shumate, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Research Scientist**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU
-
-
-[Dana Farber Cancer Institute](https://labs.dana-farber.org/meyersonlab/people/alaina-shumate-phd)
-
-[ashumate@alumni.stanford.edu](mailto:ashumate@alumni.stanford.edu)
-
-::::
 ```
 
 (ales-varabyou)=
-## [Ales Varabyou, Ph.D.](https://alevar.github.io/)
+```{grid} 1 1 1 1
+:::{grid-item-card} [Ales Varabyou, Ph.D.](https://alevar.github.io/)
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/ales-varabyou.webp
+:img-alt: Ales Varabyou, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Senior Scientist, [PacBio](https://www.pacb.com/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until February 2026, Postdoctoral Researcher<br>
+Until September 2023, Ph.D. Student
 
-:::{image} /_static/people/ales-varabyou.webp
-:width: 240px
-:alt: Ales Varabyou, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` and {ref}`Pertea <mihaela-pertea>` Labs</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Genomics Scientist and Engineer**
-
-{ref}`Pertea <mihaela-pertea>` Lab  @ JHU (until 2026)
-
-
-[PacBio](https://www.pacb.com/)
-
-[ales.varabyou@jhu.edu](mailto:ales.varabyou@jhu.edu)
-
-::::
 ```
 
 (alyssa-frazee)=
-## [Alyssa Frazee, Ph.D.](https://alyssafrazee.com)
+```{grid} 1 1 1 1
+:::{grid-item-card} [Alyssa Frazee, Ph.D.](https://alyssafrazee.com)
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/alyssa-frazee.webp
+:img-alt: Alyssa Frazee, Ph.D
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Staff Software Engineer, [Check](https://www.checkhq.com/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
-
-:::{image} /_static/people/alyssa-frazee.webp
-:width: 240px
-:alt: Alyssa Frazee, Ph.D.
+{.people-card-position}
+Until 2015, Ph.D. Student
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-
-[Stripe](https://stripe.com)
-
-[alyssa.frazee@gmail.com](mailto:alyssa.frazee@gmail.com)
-
-::::
 ```
 
 (daehwan-kim)=
-## [Daehwan Kim, Ph.D.](https://kim-lab.org/)
+```{grid} 1 1 1 1
+:::{grid-item-card} Daehwan Kim, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/daehwan-kim.webp
+:img-alt: Daehwan Kim, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position}
+<span>CEO, [Omphalos Korea, Inc.](https://omphaloslifesci.com/en)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position .last-position}
+<span>Founder, [Omphalos Lifesciences, Inc.](https://omphaloslifesci.com/en)</span>
 
-:::{image} /_static/people/daehwan-kim.webp
-:width: 240px
-:alt: Daehwan Kim, Ph.D.
+{.people-card-position}
+Until 2013, Ph.D. Student
+
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU
-
-
-University of Toronto
-
-
-[OMPHALOS Lifesciences](https://omphaloslifesci.com/)
-
-[infphilo@gmail.com](mailto:infphilo@gmail.com)
-
-::::
 ```
 
 (derrick-wood)=
-## Derrick Wood, Ph.D.
+```{grid} 1 1 1 1
+:::{grid-item-card} Derrick Wood, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/derrick-wood.webp
+:img-alt: Derrick Wood, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Founder, [Blackjack Biotechnologies](https://www.blackjackbiotech.com/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until 2015, Postdoctoral Fellow
 
-:::{image} /_static/people/derrick-wood.webp
-:width: 240px
-:alt: Derrick Wood, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Founder**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU
-
-
-[Blackjack Biotechnologies](https://www.blackjackbiotech.com/)
-
-[dwood@cs.umd.edu](mailto:dwood@cs.umd.edu)
-
-::::
 ```
 
 (hilary-parker)=
-## [Hilary Parker, Ph.D.](https://biostat.jhsph.edu/~hiparker/)
+```{grid} 1 1 1 1
+:::{grid-item-card} Hilary Parker, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/hilary-parker.webp
+:img-alt: Hilary Parker, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Founder, Stoneware Data</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until 2013, Ph.D. Student
 
-:::{image} /_static/people/hilary-parker.webp
-:width: 240px
-:alt: Hilary Parker, Ph.D.
+{.people-card-lab}
+<span>[Department of Biostatistics](https://publichealth.jhu.edu/departments/biostatistics)<br>[Bloomberg School of Public Health](https://publichealth.jhu.edu/)</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-
-Department of Biostatistics
-
-
-Johns Hopkins Bloomberg School of Public Health
-
-[hilary@jhu.edu](mailto:hilary@jhu.edu)
-
-::::
 ```
 
 (jennifer-lu)=
-## Jennifer Lu, Ph.D.
+```{grid} 1 1 1 1
+:::{grid-item-card} Jennifer Lu, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/jennifer-lu.webp
+:img-alt: Jennifer Lu, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Bioinformatician, [Deptartment of Pathology](https://pathology.jhu.edu/), [Johns Hopkins School of Medicine](https://www.hopkinsmedicine.org/som)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until May 2024, Staff Scientist<br>
+Until October 2022, Postdoctoral Researcher<br>
+Until November 2020, Ph.D. Student
 
-:::{image} /_static/people/jennifer-lu.webp
-:width: 240px
-:alt: Jennifer Lu, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Staff Engineer**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU
-
-
-[Johns Hopkins Medicine, Division of Infectious Diseases](https://www.hopkinsmedicine.org/infectious-diseases)
-
-[jennifer.lu717@gmail.com](mailto:jennifer.lu717@gmail.com)
-
-::::
 ```
 
 (ida-shinder)=
-## Ida Shinder
+```{grid} 1 1 1 1
+:::{grid-item-card} Ida Shinder, Ph.D.
+:class-card: people-card
+:class-body: people-card-body nopic-card
+:class-title: people-card-title
 
-```{grid} 12
-:gutter: 1
+{.people-card-position}
+Until December 2025, Ph.D. Student
 
-::::{grid-item-card}
-:columns: 12 12 3 3
-
-:::{image} /_static/people/ida-shinder.webp
-:width: 240px
-:alt: Ida Shinder
+{.people-card-lab}
+<span>{ref}`Pertea <mihaela-pertea>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-[ishinde1@jhmi.edu](mailto:ishinde1@jhmi.edu)
-
-::::
 ```
 
 (jakob-heinz)=
-## Jakob Heinz
+```{grid} 1 1 1 1
+:::{grid-item-card} Jakob Heinz
+:class-card: people-card
+:class-body: people-card-body nopic-card
+:class-title: people-card-title
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+Bioinformatics and Integrative Genomics Ph.D. Student, Harvard University
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until May 2023, Undergraduate Research Assistant
 
-:::{image} /_static/people/jakob-heinz.webp
-:width: 240px
-:alt: Jakob Heinz
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-[jheinz3@jhu.edu](mailto:jheinz3@jhu.edu)
-
-::::
 ```
 
 (kuan-hao-chao)=
-## [Kuan-Hao Chao, Ph.D.](https://khchao.com/)
+```{grid} 1 1 1 1
+:::{grid-item-card} [Kuan-Hao Chao, Ph.D.](https://khchao.com/)
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/kuan-hao-chao.webp
+:img-alt: Kuan-Hao Chao, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Machine Learning Researcher, [Calico Life Sciences](https://www.calicolabs.com/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until August 2025, Ph.D. Student
 
-:::{image} /_static/people/kuan-hao-chao.webp
-:width: 240px
-:alt: Kuan-Hao Chao, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` and {ref}`Pertea <mihaela-pertea>` Labs</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Senior Deep Learning Scientist**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU (until 2025)
-
-
-[Illumina AI Lab](https://www.illumina.com/)
-
-[kuanhao.chao@gmail.com](mailto:kuanhao.chao@gmail.com)
-
-::::
 ```
 
 (li-song)=
-## [Li Song, Ph.D.](https://mourisl.github.io/)
+```{grid} 1 1 1 1
+:::{grid-item-card} Li Song, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/li-song.webp
+:img-alt: Li Song, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Assistant Professor, [Department of Biomedical Data Science, Geisel School of Medicine](https://geiselmed.dartmouth.edu/bmds/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-institution .last-position}
+[Song Lab, at Dartmouth](https://mourisl.github.io/)
 
-:::{image} /_static/people/li-song.webp
-:width: 240px
-:alt: Li Song, Ph.D.
+{.people-card-position}
+Until 2018, Ph.D. Student
+
+{.people-card-lab}
+<span>{ref}`Florea <liliana-florea>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Assistant Professor**
-
-{ref}`Florea <liliana-florea>` Lab  @ JHU (until 2018)
-
-
-[Dartmouth Geisel School of Medicine](https://geiselmed.dartmouth.edu/bmds/)
-
-[Li.Song@dartmouth.edu](mailto:Li.Song@dartmouth.edu)
-
-::::
 ```
 
 (markus-sommer)=
-## [Markus Sommer, Ph.D.](https://www.markus.bio/)
+```{grid} 1 1 1 1
+:::{grid-item-card} [Markus Sommer, Ph.D.](https://www.markus.bio/)
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/markus-sommer.webp
+:img-alt: Markus Sommer, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Principal Scientist, [Aletira Thearapeutics](https://aletiratherapeutics.com/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until September 2024, Postdoctoral Researcher<br>
+Until August 2023, Ph.D. Student
 
-:::{image} /_static/people/markus-sommer.webp
-:width: 240px
-:alt: Markus Sommer, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Principal Scientist**
-**Principal Investigator**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU (until 2024)
-
-
-[Aletira Therapeutics](https://aletiratherapeutics.com)
-
-
-[National Biodefense Analysis and Countermeasures Center](https://www.dhs.gov/science-and-technology/national-biodefense-analysis-and-countermeasures-center)
-
-[markusjsommer@gmail.com](mailto:markusjsommer@gmail.com)
-
-::::
 ```
 
 (rachel-sherman)=
-## Rachel Sherman, Ph.D.
+```{grid} 1 1 1 1
+:::{grid-item-card} Rachel Sherman, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/rachel-sherman.webp
+:img-alt: Rachel Sherman, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Staff Bioinformatics Support Scientist, [Illumina](https://www.illumina.com/)</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until January 2021, Ph.D. Student
 
-:::{image} /_static/people/rachel-sherman.webp
-:width: 240px
-:alt: Rachel Sherman, Ph.D.
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` Lab</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Staff Bioinformatics Support Scientist**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab  @ JHU (until 2020)
-
-
-Salzberg Lab @ JHU (until 2020)
-
-
-[Illumina](https://www.illumina.com/)
-
-[rachel.sherman@illumina.com](mailto:rachel.sherman@illumina.com)
-
-::::
 ```
+
 
 (beril-erdogdu)=
-## Beril Erdogdu
+```{grid} 1 1 1 1
+:::{grid-item-card} Beril Erdogdu, Ph.D.
+:class-card: people-card .nonfac-card
+:class-body: people-card-body
+:class-title: people-card-title
+:img-top: /_static/people/beril-erdogdu.webp
+:img-alt: Beril Erdogdu, Ph.D.
 
-```{grid} 12
-:gutter: 1
+{.people-card-position .last-position}
+<span>Postdoctoral Researcher, University of California, Berkeley</span>
 
-::::{grid-item-card}
-:columns: 12 12 3 3
+{.people-card-position}
+Until August 2026, Ph.D. Student
 
-:::{image} /_static/people/beril-erdogdu.webp
-:width: 240px
-:alt: Beril Erdogdu
+{.people-card-lab}
+<span>{ref}`Salzberg <steven-l-salzberg>` and {ref}`Pertea <mihaela-pertea>` Labs</span>
 :::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Ph.D. student**
-
-{ref}`Salzberg <steven-l-salzberg>` Lab
-{ref}`Pertea <mihaela-pertea>` Lab
-
-{{ bme }}
-
-[berdogd1@jhu.edu](mailto:berdogd1@jhu.edu)
-
-::::
-```
-
-
-(kalen-clifton)=
-## Kalen Clifton
-
-```{grid} 12
-:gutter: 1
-
-::::{grid-item-card}
-:columns: 12 12 3 3
-
-:::{image} /_static/people/kalen-clifton.webp
-:width: 240px
-:alt: Kalen Clifton
-:::
-
-::::
-
-::::{grid-item-card}
-:columns: 12 12 9 9
-
-**Ph.D. student**
-
-{ref}`Fan <jean-fan>` Lab
-
-{{ bme }}
-
-[kclifto2@jh.edu](mailto:kclifto2@jh.edu)
-
-::::
 ```

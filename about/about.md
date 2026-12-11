@@ -1,3 +1,8 @@
+---
+html_theme.sidebar_primary.remove: true
+html_theme.sidebar_secondary.remove: true
+---
+
 (about)=
 # The Center for Computational Biology
 
@@ -37,7 +42,7 @@ including:
 - <abbr title="Measuring gene expression in individual cells.">single-cell expression analysis</abbr>
 
 {{ CCB }} is organized as a research center within the **{{ wse }} (WSE)**, with faculty
-members spanning {{ WSE }}, the **{{som}} (SOM)**, the **{{ sph }} (SPH)**, and the **{{ ksas }} (KSAS)**. 
+members spanning {{ WSE }}, the **{{som}} (SOM)**, the **{{ sph }} (SPH)**, and the **{{ ksas }} (KSAS)**.
 The Center is closely affiliated with:
 
 - {{ bme }}, which is in the {{ som }} and {{ wse }}
@@ -64,8 +69,8 @@ over 34,000 core processors and 13 petabytes of storage.
 (directions)=
 ## Directions
 
-Since January 2020, {{ CCB }} has been headquartered in the 
-[Wyman Park Building](https://www.google.com/maps/search/?api=1&query=3100+Wyman+Park+Drive+Baltimore+MD+21211) at 
-the Homewood Campus. 
-Maps of the [Homewood Campus](https://www.jhu.edu/assets/uploads/2025/10/Digital-and-Kiosk-Campus-Map-Update-Rev.pdf) and 
+Since January 2020, {{ CCB }} has been headquartered in the
+[Wyman Park Building](https://www.google.com/maps/search/?api=1&query=3100+Wyman+Park+Drive+Baltimore+MD+21211) at
+the Homewood Campus.
+Maps of the [Homewood Campus](https://www.jhu.edu/assets/uploads/2025/10/Digital-and-Kiosk-Campus-Map-Update-Rev.pdf) and
 [Johns Hopkins Medical Campus](https://www.hopkinsmedicine.org/-/media/jhm/documents/location-maps/jhh-campus-map-english.pdf) can be found here.
