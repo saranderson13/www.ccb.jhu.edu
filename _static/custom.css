@@ -200,6 +200,10 @@ ul.navbar-nav li:not(:last-child)::after {
     max-width: 20%;
 }
 
+.bd-links__title[role="heading"] {
+    display: none;
+}
+
 .bd-sidebar-primary #pst-collapse-sidebar-button:hover .pst-icon,
 .bd-sidebar-primary #pst-collapse-sidebar-button:hover .pst-collapse-sidebar-label,
 nav.bd-links li>a:hover {

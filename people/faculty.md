@@ -57,7 +57,7 @@ Bloomberg Distinguished Professor
 Associate Director, Center for Computational Biology
 
 {.people-card-position .last-position}
-Assocate Professor
+Professor
 
 {.people-card-institution}
 [Whiting School of Engineering](https://engineering.jhu.edu/)
