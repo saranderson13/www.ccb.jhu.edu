@@ -39,6 +39,7 @@ extensions = [
     "sphinx_copybutton",
     "sphinxcontrib.bibtex",
     "sphinx_plotly_directive",
+    "sphinx_new_tab_link"
 ]
 
 
